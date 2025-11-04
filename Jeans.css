@@ -1,0 +1,130 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing: border-box;
+}
+.section{
+    margin-left:300px;
+    height: 1000px;
+    display:grid;
+    gap:20px;
+    grid-template-areas: 
+    "navbar navbar navbar navbar"
+    "header header header header"
+    "section1 section2 section3 section4"
+    "section5 section6 section7 section8"
+    "footer footer footer footer"
+    "footer1 footer1 footer1 footer1"
+    "footer2 footer2 footer2 footer2";
+}
+.div1{
+    height:30px;
+    grid-area: navbar;
+}
+.div2{
+     height: 500px;
+     grid-area: header;
+     background-size: cover;
+     background-image: url("https://www.w3schools.com/w3images/jeans.jpg");
+}
+.header{
+    margin-left: 50px;
+    line-height:80px;
+    color:white;
+    font-size:50px;;
+}
+.button{
+    margin-left:50px;
+    background-color:black;
+    color:white;
+    width: 100px;
+}
+.div3{
+     grid-area: section1;
+}
+.div4{
+     grid-area: section2;
+}
+.div5{
+     grid-area: section3;
+}  
+.div6{
+     grid-area: section4;
+}
+.div7{
+    grid-area: section5;
+}
+.div8{
+    grid-area: section6;
+}
+.div9{
+    grid-area: section7;
+}
+.div10{
+    grid-area: section8;
+}
+.div11{
+    height:250px;
+    background-color:black;
+    color:white;
+    grid-area: footer;
+    line-height:50px;
+}
+.sub,.sub2{
+    margin-left: 50px;
+   
+}
+.sub1{
+    margin-left: 50px;
+    width: 1000px;
+    height:30px;
+}
+.sub2{
+   background-color: orangered;
+   width: 80px;
+}
+.div12{
+    grid-area: footer1;
+    display:flex;
+   justify-content:center;
+   justify-content: space-between;
+}
+.contact{
+    margin-left: 20px;
+    line-height:50px;
+}
+.cont{
+    text-align:center;
+}
+.contact input,button{
+    width:250px;
+    height: 30px;
+}
+.contact button{
+    background-color:black;
+    color:white;
+}
+button:hover{
+    background-color: rgb(162, 161, 161);
+    border: 2px solid rgb(162, 161, 161);
+}
+.about{
+    padding-top: 10px;
+}
+.about p{
+    margin-right: 50px;
+    line-height:30px;
+    text-decoration-line: underline;
+}
+.store{
+    margin-right:350px;
+    line-height:30px;
+}
+.div13{
+    background-color:black;
+    color:white;
+    height:80px;
+    text-align:center;
+    padding: 25px;
+    grid-area: footer2;
+}
